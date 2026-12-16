@@ -1,0 +1,16 @@
+{
+  "_QPVersion": "1.0.0",
+  "name": "UIEnhancements",
+  "id": "UIEnhancements",
+  "author": "zjavierf (Quest port)",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8_7379",
+  "description": "Adds clean background panels behind game menus and hides main menu buttons.",
+  "dependencies": [],
+  "modFiles": [],
+  "lateModFiles": ["libuienhancements.so"],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": []
+}
